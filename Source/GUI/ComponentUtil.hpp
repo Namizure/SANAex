@@ -478,6 +478,8 @@ public:
 
 
 	CustomTextButton() {
+		
+
 		setColour(juce::TextButton::buttonColourId, juce::Colour(147, 145, 150));
 		setColour(juce::TextButton::textColourOffId, juce::Colour(32, 33, 40));
 
@@ -567,6 +569,14 @@ private:
 class CustomComboBoxLookAndFeel : public juce::LookAndFeel_V4 {
 public:
 	CustomComboBoxLookAndFeel() {
+
+		//setColour(juce::ComboBox::textColourId, juce::Colour(0xff202128));
+		setColour(juce::PopupMenu::backgroundColourId, juce::Colour(0xff242426));
+		setColour(juce::PopupMenu::highlightedBackgroundColourId, juce::Colour(0xffc83030));
+		setColour(juce::PopupMenu::textColourId, juce::Colour(0xffffffff));
+		setColour(juce::PopupMenu::highlightedTextColourId, juce::Colour(0xffffffff));
+
+
 		setColour(juce::ComboBox::backgroundColourId, juce::Colour(0.0f, 0.0f, 0.0f, 0.0f));
 		setColour(juce::ComboBox::textColourId, juce::Colour(32, 33, 40));
 		setColour(juce::ComboBox::outlineColourId, juce::Colours::transparentBlack.withAlpha(0.0f));
@@ -615,6 +625,13 @@ public:
 class PatternComboBoxLookAndFeel : public juce::LookAndFeel_V4 {
 public:
 	PatternComboBoxLookAndFeel() {
+
+		//setColour(juce::ComboBox::textColourId, juce::Colour(0xff202128));
+		setColour(juce::PopupMenu::backgroundColourId, juce::Colour(0xff242426));
+		setColour(juce::PopupMenu::highlightedBackgroundColourId, juce::Colour(0xffc83030));
+		setColour(juce::PopupMenu::textColourId, juce::Colour(0xffffffff));
+		setColour(juce::PopupMenu::highlightedTextColourId, juce::Colour(0xffffffff));
+
 		setColour(juce::ComboBox::backgroundColourId, juce::Colour(71, 71, 78));
 		setColour(juce::ComboBox::textColourId, juce::Colour(170, 170, 175));
 		setColour(juce::ComboBox::outlineColourId, juce::Colours::transparentBlack.withAlpha(0.0f));

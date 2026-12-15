@@ -39,7 +39,7 @@
               file="Source/GUI/BarlowCondensedMedium.ttf"/>
         <FILE id="r0XRgY" name="OFL.txt" compile="0" resource="1" file="Source/GUI/OFL.txt"/>
         <FILE id="imlK37" name="BarlowCondensed-Regular.ttf" compile="0" resource="1"
-              file="../../AppData/Local/Microsoft/Windows/Fonts/BarlowCondensed-Regular.ttf"/>
+              file="Source/GUI/BarlowCondensed-Regular.ttf"/>
         <FILE id="IbRL7q" name="ComponentUtil.hpp" compile="0" resource="0"
               file="Source/GUI/ComponentUtil.hpp"/>
         <FILE id="WDXyRw" name="ParametersComponent.cpp" compile="1" resource="0"
@@ -49,6 +49,24 @@
         <FILE id="VPvzso" name="ProjectFonts.h" compile="0" resource="0" file="Source/GUI/ProjectFonts.h"/>
         <FILE id="z9GxHY" name="ScopeComponent.hpp" compile="0" resource="0"
               file="Source/GUI/ScopeComponent.hpp"/>
+        <FILE id="wgAa6e" name="PresetManager.cpp" compile="1" resource="0" file="Source/GUI/PresetManager.cpp"/>
+        <FILE id="aDd9HJ" name="PresetManager.h" compile="0" resource="0" file="Source/GUI/PresetManager.h"/>
+        <FILE id="DqNzXy" name="PresetUI.h" compile="0" resource="0" file="Source/GUI/PresetUI.h"/>
+        <GROUP id="{kgDlqd-LNF}" name="LNF">
+          <FILE id="9M1zh9" name="ManekiDropShadow.h" compile="0" resource="0" file="Source/GUI/LNF/ManekiDropShadow.h"/>
+          <FILE id="eMFCym" name="ManekiText.h" compile="0" resource="0" file="Source/GUI/LNF/ManekiText.h"/>
+          <FILE id="wOq2tL" name="MyButton4LookAndFeel.cpp" compile="1" resource="0" file="Source/GUI/LNF/MyButton4LookAndFeel.cpp"/>
+          <FILE id="JqZiWf" name="MyButton4LookAndFeel.h" compile="0" resource="0" file="Source/GUI/LNF/MyButton4LookAndFeel.h"/>
+          <FILE id="w3saPt" name="MyButton5LookAndFeel.cpp" compile="1" resource="0" file="Source/GUI/LNF/MyButton5LookAndFeel.cpp"/>
+          <FILE id="SQZqXK" name="MyButton5LookAndFeel.h" compile="0" resource="0" file="Source/GUI/LNF/MyButton5LookAndFeel.h"/>
+          <FILE id="kgDAqu" name="MyButton6LookAndFeel.cpp" compile="1" resource="0" file="Source/GUI/LNF/MyButton6LookAndFeel.cpp"/>
+          <FILE id="3gLGPU" name="MyButton6LookAndFeel.h" compile="0" resource="0" file="Source/GUI/LNF/MyButton6LookAndFeel.h"/>
+          <FILE id="S3cRq5" name="MyComboBox2LookAndFeel.cpp" compile="1" resource="0" file="Source/GUI/LNF/MyComboBox2LookAndFeel.cpp"/>
+          <FILE id="P1l590" name="MyComboBox2LookAndFeel.h" compile="0" resource="0" file="Source/GUI/LNF/MyComboBox2LookAndFeel.h"/>
+          <FILE id="AgsZlI" name="MyInterface.cpp" compile="1" resource="0" file="Source/GUI/LNF/MyInterface.cpp"/>
+          <FILE id="gGYoDN" name="MyInterface.h" compile="0" resource="0" file="Source/GUI/LNF/MyInterface.h"/>
+          <FILE id="euj7IX" name="MyInterfaceFonts.h" compile="0" resource="0" file="Source/GUI/LNF/MyInterfaceFonts.h"/>
+        </GROUP>
       </GROUP>
       <FILE id="aLB7qH" name="BaseAudioProcessor.cpp" compile="1" resource="0"
             file="Source/BaseAudioProcessor.cpp"/>
@@ -93,52 +111,77 @@
         <MODULEPATH id="juce_audio_processors_headless" path="../../../../JUCE/modules"/>
       </MODULEPATHS>
     </XCODE_MAC>
-    <VS2022 targetFolder="Builds/VisualStudio2022">
+    <VS2022 targetFolder="Builds/VisualStudio2022" extraCompilerFlags="/bigobj /utf-8">
       <CONFIGURATIONS>
         <CONFIGURATION isDebug="1" name="Debug"/>
         <CONFIGURATION isDebug="0" name="Release"/>
       </CONFIGURATIONS>
       <MODULEPATHS>
-        <MODULEPATH id="juce_audio_basics" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_audio_devices" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_audio_formats" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_audio_plugin_client" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_audio_processors" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_audio_processors_headless" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_audio_utils" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_core" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_cryptography" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_data_structures" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_dsp" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_events" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_graphics" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_gui_basics" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_gui_extra" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_opengl" path="C:\JUCE\modules"/>
-        <MODULEPATH id="juce_video" path="C:\JUCE\modules"/>
+        <MODULEPATH id="juce_audio_basics" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_audio_devices" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_audio_formats" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_audio_processors" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_audio_utils" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_core" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_cryptography" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_data_structures" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_dsp" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_events" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_graphics" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_gui_basics" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_gui_extra" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_opengl" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_video" path="C:\JUCE8\modules"/>
       </MODULEPATHS>
     </VS2022>
+    <VS2026 targetFolder="Builds/VisualStudio2026" extraCompilerFlags="/bigobj /utf-8">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug"/>
+        <CONFIGURATION isDebug="0" name="Release"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_audio_devices" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_audio_formats" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_audio_processors" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_audio_utils" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_core" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_cryptography" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_data_structures" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_dsp" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_events" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_graphics" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_gui_basics" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_gui_extra" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_opengl" path="C:\JUCE8\modules"/>
+        <MODULEPATH id="juce_video" path="C:\JUCE8\modules"/>
+      </MODULEPATHS>
+    </VS2026>
   </EXPORTFORMATS>
   <MODULES>
-    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
-    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
-    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
     <MODULE id="juce_audio_plugin_client" showAllCode="1" useLocalCopy="0"
-            useGlobalPath="1"/>
-    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+            useGlobalPath="0"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
     <MODULE id="juce_audio_processors_headless" showAllCode="1" useLocalCopy="0"
-            useGlobalPath="1"/>
-    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
-    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
-    <MODULE id="juce_cryptography" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
-    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
-    <MODULE id="juce_dsp" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
-    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
-    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
-    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
-    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
-    <MODULE id="juce_opengl" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
-    <MODULE id="juce_video" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+            useGlobalPath="0"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_cryptography" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_dsp" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_opengl" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_video" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
   </MODULES>
   <JUCEOPTIONS JUCE_VST3_CAN_REPLACE_VST2="0"/>
 </JUCERPROJECT>

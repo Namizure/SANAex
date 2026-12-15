@@ -19,6 +19,7 @@
 #include <juce_audio_formats/juce_audio_formats.h>
 #include <juce_audio_plugin_client/juce_audio_plugin_client.h>
 #include <juce_audio_processors/juce_audio_processors.h>
+#include <juce_audio_processors_headless/juce_audio_processors_headless.h>
 #include <juce_audio_utils/juce_audio_utils.h>
 #include <juce_core/juce_core.h>
 #include <juce_cryptography/juce_cryptography.h>
@@ -31,6 +32,7 @@
 #include <juce_opengl/juce_opengl.h>
 #include <juce_video/juce_video.h>
 
+#include "BinaryData.h"
 
 #if defined (JUCE_PROJUCER_VERSION) && JUCE_PROJUCER_VERSION < JUCE_VERSION
  /** If you've hit this error then the version of the Projucer that was used to generate this project is
@@ -50,9 +52,9 @@
 #if ! JUCE_DONT_DECLARE_PROJECTINFO
 namespace ProjectInfo
 {
-    const char* const  projectName    = "SANA_8bit_VST";
+    const char* const  projectName    = "SANAex";
     const char* const  companyName    = "";
-    const char* const  versionString  = "2.00";
-    const int          versionNumber  = 0x20000;
+    const char* const  versionString  = "2.08";
+    const int          versionNumber  = 0x20800;
 }
 #endif

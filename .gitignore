@@ -78,3 +78,8 @@ Makefile
 
 # JUCE (cloned for local development)
 /JUCE/
+/JuceLibraryCode
+/out
+CMakeLists.txt
+CMakePresets.json
+.github/workflows/build.yml
